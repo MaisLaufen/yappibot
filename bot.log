@@ -1,0 +1,1009 @@
+2026-04-14 21:44:07,304 | INFO | aiogram.dispatcher | Start polling
+2026-04-14 21:44:11,921 | INFO | aiogram.dispatcher | Run polling for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 21:44:28,512 | INFO | aiogram.event | Update id=947784670 is handled. Duration 547 ms by bot id=8792077486
+2026-04-14 21:44:31,286 | ERROR | root | Unhandled error: objects_help() missing 1 required positional argument: 'role'
+Traceback (most recent call last):
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 183, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\middlewares\auth.py", line 23, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+                 ^^^^^^^^^
+TypeError: objects_help() missing 1 required positional argument: 'role'
+2026-04-14 21:44:31,513 | INFO | aiogram.event | Update id=947784671 is handled. Duration 234 ms by bot id=8792077486
+2026-04-14 21:44:37,636 | ERROR | root | Unhandled error: users_help() missing 1 required positional argument: 'role'
+Traceback (most recent call last):
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 183, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\middlewares\auth.py", line 23, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+                 ^^^^^^^^^
+TypeError: users_help() missing 1 required positional argument: 'role'
+2026-04-14 21:44:37,832 | INFO | aiogram.event | Update id=947784672 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:44:39,039 | ERROR | root | Unhandled error: global_stats() missing 1 required positional argument: 'role'
+Traceback (most recent call last):
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 183, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\middlewares\auth.py", line 23, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+                 ^^^^^^^^^
+TypeError: global_stats() missing 1 required positional argument: 'role'
+2026-04-14 21:44:39,228 | INFO | aiogram.event | Update id=947784673 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 21:44:40,001 | ERROR | root | Unhandled error: salary_report_help() missing 1 required positional argument: 'role'
+Traceback (most recent call last):
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 183, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\middlewares\auth.py", line 23, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+                 ^^^^^^^^^
+TypeError: salary_report_help() missing 1 required positional argument: 'role'
+2026-04-14 21:44:40,212 | INFO | aiogram.event | Update id=947784674 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:44:41,520 | ERROR | root | Unhandled error: rates_help() missing 1 required positional argument: 'role'
+Traceback (most recent call last):
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 183, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\middlewares\auth.py", line 23, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+                 ^^^^^^^^^
+TypeError: rates_help() missing 1 required positional argument: 'role'
+2026-04-14 21:44:41,793 | INFO | aiogram.event | Update id=947784675 is handled. Duration 265 ms by bot id=8792077486
+2026-04-14 21:45:25,008 | INFO | aiogram.dispatcher | Polling stopped
+2026-04-14 21:45:25,242 | INFO | aiogram.dispatcher | Polling stopped for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 21:45:28,778 | INFO | aiogram.dispatcher | Start polling
+2026-04-14 21:45:29,753 | INFO | aiogram.dispatcher | Run polling for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 21:45:32,251 | ERROR | root | Unhandled error: objects_help() missing 1 required positional argument: 'role'
+Traceback (most recent call last):
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 183, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\middlewares\auth.py", line 23, in __call__
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+                 ^^^^^^^^^
+TypeError: objects_help() missing 1 required positional argument: 'role'
+2026-04-14 21:45:32,833 | INFO | aiogram.event | Update id=947784676 is handled. Duration 592 ms by bot id=8792077486
+2026-04-14 21:45:34,917 | ERROR | root | Unhandled error: global_stats() missing 1 required positional argument: 'role'
+Traceback (most recent call last):
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 183, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\middlewares\auth.py", line 23, in __call__
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+                 ^^^^^^^^^
+TypeError: global_stats() missing 1 required positional argument: 'role'
+2026-04-14 21:45:35,097 | INFO | aiogram.event | Update id=947784677 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 21:47:47,893 | INFO | aiogram.dispatcher | Polling stopped
+2026-04-14 21:47:48,142 | INFO | aiogram.dispatcher | Polling stopped for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 21:47:51,561 | INFO | aiogram.dispatcher | Start polling
+2026-04-14 21:47:52,523 | INFO | aiogram.dispatcher | Run polling for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 21:47:58,838 | INFO | aiogram.event | Update id=947784678 is handled. Duration 452 ms by bot id=8792077486
+2026-04-14 21:48:12,790 | INFO | aiogram.event | Update id=947784679 is handled. Duration 0 ms by bot id=8792077486
+2026-04-14 21:48:41,405 | INFO | aiogram.event | Update id=947784680 is handled. Duration 233 ms by bot id=8792077486
+2026-04-14 21:48:48,826 | INFO | aiogram.event | Update id=947784681 is handled. Duration 234 ms by bot id=8792077486
+2026-04-14 21:49:04,381 | INFO | aiogram.event | Update id=947784682 is not handled. Duration 0 ms by bot id=8792077486
+2026-04-14 21:49:08,368 | INFO | aiogram.event | Update id=947784683 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 21:49:21,649 | INFO | aiogram.event | Update id=947784684 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 21:49:29,118 | INFO | aiogram.event | Update id=947784685 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 21:49:31,083 | INFO | aiogram.event | Update id=947784686 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 21:49:43,455 | INFO | aiogram.event | Update id=947784687 is handled. Duration 0 ms by bot id=8792077486
+2026-04-14 21:49:49,891 | INFO | aiogram.event | Update id=947784688 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 21:50:43,636 | INFO | aiogram.event | Update id=947784689 is handled. Duration 235 ms by bot id=8792077486
+2026-04-14 21:52:17,863 | INFO | aiogram.dispatcher | Polling stopped
+2026-04-14 21:52:18,124 | INFO | aiogram.dispatcher | Polling stopped for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 21:52:21,376 | INFO | aiogram.dispatcher | Start polling
+2026-04-14 21:52:22,138 | INFO | aiogram.dispatcher | Run polling for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 21:52:27,573 | INFO | aiogram.event | Update id=947784690 is handled. Duration 984 ms by bot id=8792077486
+2026-04-14 21:52:29,760 | INFO | aiogram.event | Update id=947784691 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 21:52:36,071 | INFO | aiogram.event | Update id=947784692 is handled. Duration 265 ms by bot id=8792077486
+2026-04-14 21:52:40,165 | INFO | aiogram.event | Update id=947784693 is handled. Duration 389 ms by bot id=8792077486
+2026-04-14 21:52:42,305 | INFO | aiogram.event | Update id=947784694 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 21:52:51,342 | INFO | aiogram.dispatcher | Polling stopped
+2026-04-14 21:52:51,592 | INFO | aiogram.dispatcher | Polling stopped for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 21:53:02,000 | INFO | aiogram.dispatcher | Start polling
+2026-04-14 21:53:02,621 | INFO | aiogram.dispatcher | Run polling for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 21:53:13,810 | INFO | aiogram.event | Update id=947784695 is handled. Duration 438 ms by bot id=8792077486
+2026-04-14 21:53:15,031 | INFO | aiogram.event | Update id=947784696 is handled. Duration 172 ms by bot id=8792077486
+2026-04-14 21:53:17,933 | INFO | aiogram.event | Update id=947784697 is handled. Duration 172 ms by bot id=8792077486
+2026-04-14 21:53:30,895 | INFO | aiogram.event | Update id=947784698 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 21:53:34,375 | INFO | aiogram.event | Update id=947784699 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:53:43,282 | INFO | aiogram.event | Update id=947784700 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 21:53:49,021 | INFO | aiogram.event | Update id=947784701 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 21:53:53,069 | INFO | aiogram.event | Update id=947784702 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 21:53:53,729 | INFO | aiogram.event | Update id=947784703 is handled. Duration 171 ms by bot id=8792077486
+2026-04-14 21:53:57,445 | INFO | aiogram.event | Update id=947784704 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:54:00,278 | INFO | aiogram.event | Update id=947784705 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 21:54:00,510 | INFO | aiogram.event | Update id=947784706 is handled. Duration 171 ms by bot id=8792077486
+2026-04-14 21:54:03,306 | ERROR | root | Unhandled error: UNIQUE constraint failed: users.telegram_id
+Traceback (most recent call last):
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 183, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\middlewares\auth.py", line 39, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\handlers\admin.py", line 223, in user_add_finish
+    await db.add_user(
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\database\db_handler.py", line 68, in add_user
+    return await self._execute(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\database\db_handler.py", line 40, in _execute
+    cur = await db.execute(query, params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiosqlite\core.py", line 223, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiosqlite\core.py", line 160, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiosqlite\core.py", line 63, in _connection_worker_thread
+    result = function()
+             ^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: users.telegram_id
+2026-04-14 21:54:03,902 | INFO | aiogram.event | Update id=947784707 is handled. Duration 610 ms by bot id=8792077486
+2026-04-14 21:54:04,213 | INFO | aiogram.event | Update id=947784708 is handled. Duration 765 ms by bot id=8792077486
+2026-04-14 21:54:07,344 | INFO | aiogram.event | Update id=947784709 is handled. Duration 234 ms by bot id=8792077486
+2026-04-14 21:54:11,369 | INFO | aiogram.event | Update id=947784710 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:54:21,168 | INFO | aiogram.event | Update id=947784711 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 21:54:37,509 | INFO | aiogram.event | Update id=947784712 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 21:54:49,825 | INFO | aiogram.event | Update id=947784713 is handled. Duration 171 ms by bot id=8792077486
+2026-04-14 21:54:53,464 | INFO | aiogram.event | Update id=947784714 is handled. Duration 234 ms by bot id=8792077486
+2026-04-14 21:54:59,153 | INFO | aiogram.event | Update id=947784715 is handled. Duration 172 ms by bot id=8792077486
+2026-04-14 21:55:03,133 | ERROR | root | Unhandled error: UNIQUE constraint failed: users.telegram_id
+Traceback (most recent call last):
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 183, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\middlewares\auth.py", line 39, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\handlers\admin.py", line 223, in user_add_finish
+    await message.answer("Введите почасовую ставку (например 550.5):")
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\database\db_handler.py", line 68, in add_user
+    return await self._execute(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\database\db_handler.py", line 40, in _execute
+    cur = await db.execute(query, params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiosqlite\core.py", line 223, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiosqlite\core.py", line 160, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiosqlite\core.py", line 63, in _connection_worker_thread
+    result = function()
+             ^^^^^^^^^^
+sqlite3.IntegrityError: UNIQUE constraint failed: users.telegram_id
+2026-04-14 21:55:03,329 | INFO | aiogram.event | Update id=947784716 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:55:43,428 | INFO | aiogram.dispatcher | Polling stopped
+2026-04-14 21:55:43,677 | INFO | aiogram.dispatcher | Polling stopped for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 21:55:46,593 | INFO | aiogram.dispatcher | Start polling
+2026-04-14 21:55:47,320 | INFO | aiogram.dispatcher | Run polling for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 21:55:48,447 | INFO | aiogram.event | Update id=947784717 is handled. Duration 532 ms by bot id=8792077486
+2026-04-14 21:55:52,179 | INFO | aiogram.event | Update id=947784718 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 21:55:54,895 | INFO | aiogram.event | Update id=947784719 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 21:56:02,824 | INFO | aiogram.event | Update id=947784720 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 21:56:03,937 | INFO | aiogram.event | Update id=947784721 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 21:56:06,767 | INFO | aiogram.event | Update id=947784722 is handled. Duration 265 ms by bot id=8792077486
+2026-04-14 21:56:07,251 | INFO | aiogram.event | Update id=947784723 is handled. Duration 546 ms by bot id=8792077486
+2026-04-14 21:56:10,079 | INFO | aiogram.event | Update id=947784724 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 21:56:13,215 | INFO | aiogram.event | Update id=947784725 is handled. Duration 234 ms by bot id=8792077486
+2026-04-14 21:56:14,023 | INFO | aiogram.event | Update id=947784726 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 21:56:17,334 | INFO | aiogram.event | Update id=947784727 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:56:20,252 | INFO | aiogram.event | Update id=947784728 is handled. Duration 280 ms by bot id=8792077486
+2026-04-14 21:56:23,800 | INFO | aiogram.event | Update id=947784729 is handled. Duration 250 ms by bot id=8792077486
+2026-04-14 21:56:26,288 | INFO | aiogram.event | Update id=947784730 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 21:56:29,143 | INFO | aiogram.event | Update id=947784731 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 21:56:31,418 | INFO | aiogram.event | Update id=947784732 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 21:56:33,894 | INFO | aiogram.event | Update id=947784733 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 21:56:40,284 | INFO | aiogram.event | Update id=947784734 is handled. Duration 235 ms by bot id=8792077486
+2026-04-14 21:56:52,478 | INFO | aiogram.event | Update id=947784735 is handled. Duration 155 ms by bot id=8792077486
+2026-04-14 21:56:55,632 | INFO | aiogram.event | Update id=947784736 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:56:55,968 | INFO | aiogram.event | Update id=947784737 is handled. Duration 311 ms by bot id=8792077486
+2026-04-14 21:56:57,276 | INFO | aiogram.event | Update id=947784738 is handled. Duration 171 ms by bot id=8792077486
+2026-04-14 21:56:59,161 | INFO | aiogram.event | Update id=947784739 is handled. Duration 610 ms by bot id=8792077486
+2026-04-14 21:56:59,606 | INFO | aiogram.event | Update id=947784740 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 21:57:01,335 | INFO | aiogram.event | Update id=947784741 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:57:04,743 | INFO | aiogram.event | Update id=947784742 is handled. Duration 250 ms by bot id=8792077486
+2026-04-14 21:57:06,826 | INFO | aiogram.event | Update id=947784743 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:57:07,215 | INFO | aiogram.event | Update id=947784744 is handled. Duration 234 ms by bot id=8792077486
+2026-04-14 21:57:10,103 | INFO | aiogram.event | Update id=947784745 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:57:10,262 | INFO | aiogram.event | Update id=947784746 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 21:57:14,237 | INFO | aiogram.event | Update id=947784747 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 21:57:14,411 | INFO | aiogram.event | Update id=947784748 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:57:17,201 | INFO | aiogram.event | Update id=947784749 is handled. Duration 265 ms by bot id=8792077486
+2026-04-14 21:57:19,902 | INFO | aiogram.event | Update id=947784750 is handled. Duration 265 ms by bot id=8792077486
+2026-04-14 21:57:21,700 | INFO | aiogram.event | Update id=947784751 is handled. Duration 234 ms by bot id=8792077486
+2026-04-14 21:57:23,502 | INFO | aiogram.event | Update id=947784752 is handled. Duration 171 ms by bot id=8792077486
+2026-04-14 21:57:25,382 | INFO | aiogram.event | Update id=947784753 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:57:27,189 | INFO | aiogram.event | Update id=947784754 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 21:57:28,287 | INFO | aiogram.event | Update id=947784755 is handled. Duration 250 ms by bot id=8792077486
+2026-04-14 21:57:29,903 | INFO | aiogram.event | Update id=947784756 is handled. Duration 233 ms by bot id=8792077486
+2026-04-14 21:57:36,367 | INFO | aiogram.event | Update id=947784757 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 21:57:37,423 | INFO | aiogram.event | Update id=947784758 is handled. Duration 233 ms by bot id=8792077486
+2026-04-14 21:57:40,477 | INFO | aiogram.event | Update id=947784759 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:57:57,086 | INFO | aiogram.event | Update id=947784760 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 21:57:59,379 | INFO | aiogram.event | Update id=947784761 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:58:03,488 | INFO | aiogram.event | Update id=947784762 is handled. Duration 280 ms by bot id=8792077486
+2026-04-14 21:58:05,473 | INFO | aiogram.event | Update id=947784763 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 21:58:33,126 | INFO | aiogram.dispatcher | Polling stopped
+2026-04-14 21:58:33,379 | INFO | aiogram.dispatcher | Polling stopped for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 21:58:36,320 | INFO | aiogram.dispatcher | Start polling
+2026-04-14 21:58:37,228 | INFO | aiogram.dispatcher | Run polling for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 21:58:46,098 | INFO | aiogram.event | Update id=947784764 is handled. Duration 561 ms by bot id=8792077486
+2026-04-14 21:58:46,301 | INFO | aiogram.event | Update id=947784765 is handled. Duration 217 ms by bot id=8792077486
+2026-04-14 21:58:51,686 | INFO | aiogram.event | Update id=947784766 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 21:58:52,130 | INFO | aiogram.event | Update id=947784767 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 21:58:53,890 | INFO | aiogram.event | Update id=947784768 is handled. Duration 265 ms by bot id=8792077486
+2026-04-14 21:58:55,725 | INFO | aiogram.event | Update id=947784769 is handled. Duration 234 ms by bot id=8792077486
+2026-04-14 21:58:59,357 | INFO | aiogram.event | Update id=947784770 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 21:59:10,575 | ERROR | root | Unhandled error: no such table: users
+Traceback (most recent call last):
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 183, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\middlewares\auth.py", line 32, in __call__
+    user = await self.db.get_user_by_telegram_id(message.from_user.id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\database\db_handler.py", line 51, in get_user_by_telegram_id
+    return await self._fetchone(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\database\db_handler.py", line 27, in _fetchone
+    cur = await db.execute(query, params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiosqlite\core.py", line 223, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiosqlite\core.py", line 160, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiosqlite\core.py", line 63, in _connection_worker_thread
+    result = function()
+             ^^^^^^^^^^
+sqlite3.OperationalError: no such table: users
+2026-04-14 21:59:10,759 | INFO | aiogram.event | Update id=947784771 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 21:59:11,187 | INFO | aiogram.dispatcher | Polling stopped
+2026-04-14 21:59:11,438 | INFO | aiogram.dispatcher | Polling stopped for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 21:59:14,749 | INFO | aiogram.dispatcher | Start polling
+2026-04-14 21:59:15,377 | INFO | aiogram.dispatcher | Run polling for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 21:59:15,991 | INFO | aiogram.event | Update id=947784772 is handled. Duration 469 ms by bot id=8792077486
+2026-04-14 21:59:16,183 | INFO | aiogram.event | Update id=947784773 is handled. Duration 500 ms by bot id=8792077486
+2026-04-14 21:59:18,895 | INFO | aiogram.event | Update id=947784774 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 21:59:23,097 | INFO | aiogram.event | Update id=947784775 is handled. Duration 171 ms by bot id=8792077486
+2026-04-14 21:59:26,809 | INFO | aiogram.event | Update id=947784776 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 21:59:28,868 | INFO | aiogram.event | Update id=947784777 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 21:59:50,600 | INFO | aiogram.event | Update id=947784778 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 21:59:58,607 | INFO | aiogram.event | Update id=947784779 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 22:00:00,757 | INFO | aiogram.dispatcher | Polling stopped
+2026-04-14 22:00:01,019 | INFO | aiogram.dispatcher | Polling stopped for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 22:00:03,831 | INFO | aiogram.dispatcher | Start polling
+2026-04-14 22:00:04,596 | INFO | aiogram.dispatcher | Run polling for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 22:00:05,390 | INFO | aiogram.event | Update id=947784780 is handled. Duration 625 ms by bot id=8792077486
+2026-04-14 22:00:05,391 | INFO | aiogram.event | Update id=947784781 is handled. Duration 625 ms by bot id=8792077486
+2026-04-14 22:00:09,028 | INFO | aiogram.event | Update id=947784782 is handled. Duration 171 ms by bot id=8792077486
+2026-04-14 22:00:10,432 | INFO | aiogram.event | Update id=947784783 is handled. Duration 233 ms by bot id=8792077486
+2026-04-14 22:00:10,822 | INFO | aiogram.event | Update id=947784784 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 22:00:11,651 | INFO | aiogram.event | Update id=947784785 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 22:00:13,330 | INFO | aiogram.event | Update id=947784786 is handled. Duration 266 ms by bot id=8792077486
+2026-04-14 22:00:16,816 | INFO | aiogram.event | Update id=947784787 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 22:00:20,106 | ERROR | root | Unhandled error: no such table: users
+Traceback (most recent call last):
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 183, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\middlewares\auth.py", line 32, in __call__
+    user = await self.db.get_user_by_telegram_id(message.from_user.id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\database\db_handler.py", line 51, in get_user_by_telegram_id
+    return await self._fetchone(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\database\db_handler.py", line 27, in _fetchone
+    cur = await db.execute(query, params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiosqlite\core.py", line 223, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiosqlite\core.py", line 160, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiosqlite\core.py", line 63, in _connection_worker_thread
+    result = function()
+             ^^^^^^^^^^
+sqlite3.OperationalError: no such table: users
+2026-04-14 22:00:20,390 | INFO | aiogram.event | Update id=947784788 is handled. Duration 296 ms by bot id=8792077486
+2026-04-14 22:00:21,184 | INFO | aiogram.dispatcher | Polling stopped
+2026-04-14 22:00:21,427 | INFO | aiogram.dispatcher | Polling stopped for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 22:00:24,888 | INFO | aiogram.dispatcher | Start polling
+2026-04-14 22:00:25,500 | INFO | aiogram.dispatcher | Run polling for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 22:00:30,718 | INFO | aiogram.event | Update id=947784789 is handled. Duration 594 ms by bot id=8792077486
+2026-04-14 22:00:37,915 | INFO | aiogram.event | Update id=947784790 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 22:00:41,774 | INFO | aiogram.event | Update id=947784791 is handled. Duration 171 ms by bot id=8792077486
+2026-04-14 22:00:43,594 | ERROR | root | Unhandled error: no such table: users
+Traceback (most recent call last):
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 191, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 163, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 155, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\router.py", line 183, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\middlewares\auth.py", line 32, in __call__
+    user = await self.db.get_user_by_telegram_id(message.from_user.id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\database\db_handler.py", line 51, in get_user_by_telegram_id
+    return await self._fetchone(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\source\tg_bot_yanchik\database\db_handler.py", line 27, in _fetchone
+    cur = await db.execute(query, params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiosqlite\core.py", line 223, in execute
+    cursor = await self._execute(self._conn.execute, sql, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiosqlite\core.py", line 160, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\MaisLaufen\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiosqlite\core.py", line 63, in _connection_worker_thread
+    result = function()
+             ^^^^^^^^^^
+sqlite3.OperationalError: no such table: users
+2026-04-14 22:00:43,781 | INFO | aiogram.event | Update id=947784792 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 22:00:43,923 | INFO | aiogram.dispatcher | Polling stopped
+2026-04-14 22:00:44,197 | INFO | aiogram.dispatcher | Polling stopped for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 22:00:47,158 | INFO | aiogram.dispatcher | Start polling
+2026-04-14 22:00:47,776 | INFO | aiogram.dispatcher | Run polling for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 22:00:49,979 | INFO | aiogram.event | Update id=947784793 is handled. Duration 515 ms by bot id=8792077486
+2026-04-14 22:00:58,926 | INFO | aiogram.event | Update id=947784794 is handled. Duration 235 ms by bot id=8792077486
+2026-04-14 22:01:00,890 | INFO | aiogram.event | Update id=947784795 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 22:01:03,075 | INFO | aiogram.event | Update id=947784796 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 22:01:05,528 | INFO | aiogram.event | Update id=947784797 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 22:01:21,355 | INFO | aiogram.event | Update id=947784798 is handled. Duration 234 ms by bot id=8792077486
+2026-04-14 22:01:24,436 | INFO | aiogram.event | Update id=947784799 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 22:01:26,776 | INFO | aiogram.event | Update id=947784800 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 22:01:29,497 | INFO | aiogram.event | Update id=947784801 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 22:01:32,409 | INFO | aiogram.event | Update id=947784802 is handled. Duration 233 ms by bot id=8792077486
+2026-04-14 22:01:34,287 | INFO | aiogram.event | Update id=947784803 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 22:01:42,055 | INFO | aiogram.event | Update id=947784804 is handled. Duration 235 ms by bot id=8792077486
+2026-04-14 22:01:46,217 | INFO | aiogram.event | Update id=947784805 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 22:01:49,430 | INFO | aiogram.event | Update id=947784806 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 22:01:53,627 | INFO | aiogram.event | Update id=947784807 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 22:02:19,220 | INFO | aiogram.event | Update id=947784808 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 22:02:20,406 | INFO | aiogram.event | Update id=947784809 is handled. Duration 296 ms by bot id=8792077486
+2026-04-14 22:02:22,171 | INFO | aiogram.event | Update id=947784810 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 22:02:26,210 | INFO | aiogram.event | Update id=947784811 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 22:02:30,208 | INFO | aiogram.event | Update id=947784812 is handled. Duration 250 ms by bot id=8792077486
+2026-04-14 22:02:32,843 | INFO | aiogram.event | Update id=947784813 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 22:02:34,161 | INFO | aiogram.event | Update id=947784814 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 22:02:35,739 | INFO | aiogram.event | Update id=947784815 is handled. Duration 234 ms by bot id=8792077486
+2026-04-14 22:02:38,674 | INFO | aiogram.event | Update id=947784816 is handled. Duration 250 ms by bot id=8792077486
+2026-04-14 22:02:41,071 | INFO | aiogram.event | Update id=947784817 is handled. Duration 171 ms by bot id=8792077486
+2026-04-14 22:02:42,977 | INFO | aiogram.event | Update id=947784818 is handled. Duration 250 ms by bot id=8792077486
+2026-04-14 22:02:45,034 | INFO | aiogram.event | Update id=947784819 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 22:02:50,260 | INFO | aiogram.event | Update id=947784820 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 22:02:52,908 | INFO | aiogram.event | Update id=947784821 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 22:02:54,181 | INFO | aiogram.event | Update id=947784822 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 22:03:02,825 | INFO | aiogram.event | Update id=947784823 is handled. Duration 171 ms by bot id=8792077486
+2026-04-14 22:03:10,707 | INFO | aiogram.event | Update id=947784824 is handled. Duration 219 ms by bot id=8792077486
+2026-04-14 22:03:11,939 | INFO | aiogram.event | Update id=947784825 is handled. Duration 436 ms by bot id=8792077486
+2026-04-14 22:03:13,888 | INFO | aiogram.event | Update id=947784826 is handled. Duration 171 ms by bot id=8792077486
+2026-04-14 22:03:27,416 | INFO | aiogram.event | Update id=947784827 is handled. Duration 171 ms by bot id=8792077486
+2026-04-14 22:03:29,497 | INFO | aiogram.event | Update id=947784828 is handled. Duration 328 ms by bot id=8792077486
+2026-04-14 22:03:31,391 | INFO | aiogram.event | Update id=947784829 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 22:03:33,825 | INFO | aiogram.event | Update id=947784830 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 22:03:34,932 | INFO | aiogram.event | Update id=947784831 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 22:03:36,088 | INFO | aiogram.event | Update id=947784832 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 22:03:36,479 | INFO | aiogram.event | Update id=947784833 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 22:04:12,139 | INFO | aiogram.event | Update id=947784834 is handled. Duration 234 ms by bot id=8792077486
+2026-04-14 22:04:23,331 | INFO | aiogram.event | Update id=947784835 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 22:04:28,585 | INFO | aiogram.event | Update id=947784836 is handled. Duration 172 ms by bot id=8792077486
+2026-04-14 22:05:07,973 | INFO | aiogram.event | Update id=947784837 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 22:05:09,304 | INFO | aiogram.event | Update id=947784838 is handled. Duration 171 ms by bot id=8792077486
+2026-04-14 22:05:18,337 | INFO | aiogram.event | Update id=947784839 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 22:05:19,498 | INFO | aiogram.event | Update id=947784840 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 22:05:20,561 | INFO | aiogram.event | Update id=947784841 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 22:05:24,481 | INFO | aiogram.event | Update id=947784842 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 22:05:27,954 | INFO | aiogram.event | Update id=947784843 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 22:05:32,420 | INFO | aiogram.event | Update id=947784844 is handled. Duration 233 ms by bot id=8792077486
+2026-04-14 22:05:55,034 | INFO | aiogram.dispatcher | Polling stopped
+2026-04-14 22:05:55,310 | INFO | aiogram.dispatcher | Polling stopped for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 22:05:58,108 | INFO | aiogram.dispatcher | Start polling
+2026-04-14 22:05:58,845 | INFO | aiogram.dispatcher | Run polling for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 22:06:01,578 | INFO | aiogram.event | Update id=947784845 is handled. Duration 546 ms by bot id=8792077486
+2026-04-14 22:06:10,574 | INFO | aiogram.event | Update id=947784846 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 22:06:14,301 | INFO | aiogram.event | Update id=947784847 is handled. Duration 186 ms by bot id=8792077486
+2026-04-14 22:06:17,258 | INFO | aiogram.event | Update id=947784848 is handled. Duration 172 ms by bot id=8792077486
+2026-04-14 22:06:19,209 | INFO | aiogram.event | Update id=947784849 is handled. Duration 233 ms by bot id=8792077486
+2026-04-14 22:06:25,978 | INFO | aiogram.event | Update id=947784850 is handled. Duration 234 ms by bot id=8792077486
+2026-04-14 22:07:02,611 | INFO | aiogram.event | Update id=947784851 is handled. Duration 282 ms by bot id=8792077486
+2026-04-14 22:07:05,584 | INFO | aiogram.event | Update id=947784852 is handled. Duration 171 ms by bot id=8792077486
+2026-04-14 22:07:07,383 | INFO | aiogram.event | Update id=947784853 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 22:07:09,147 | INFO | aiogram.event | Update id=947784854 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 22:07:12,426 | INFO | aiogram.event | Update id=947784855 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 22:07:17,165 | INFO | aiogram.event | Update id=947784856 is handled. Duration 311 ms by bot id=8792077486
+2026-04-14 22:07:19,144 | INFO | aiogram.event | Update id=947784857 is handled. Duration 188 ms by bot id=8792077486
+2026-04-14 22:08:05,021 | INFO | aiogram.event | Update id=947784858 is handled. Duration 202 ms by bot id=8792077486
+2026-04-14 22:08:13,309 | INFO | aiogram.event | Update id=947784859 is handled. Duration 233 ms by bot id=8792077486
+2026-04-14 22:09:14,825 | INFO | aiogram.dispatcher | Polling stopped
+2026-04-14 22:09:15,094 | INFO | aiogram.dispatcher | Polling stopped for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 22:09:18,303 | INFO | aiogram.dispatcher | Start polling
+2026-04-14 22:09:19,019 | INFO | aiogram.dispatcher | Run polling for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 22:09:26,494 | INFO | aiogram.event | Update id=947784860 is handled. Duration 609 ms by bot id=8792077486
+2026-04-14 22:09:31,509 | INFO | aiogram.event | Update id=947784861 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 22:09:33,700 | INFO | aiogram.event | Update id=947784862 is handled. Duration 391 ms by bot id=8792077486
+2026-04-14 22:11:48,301 | INFO | aiogram.event | Update id=947784863 is handled. Duration 265 ms by bot id=8792077486
+2026-04-14 22:13:22,404 | INFO | aiogram.dispatcher | Polling stopped
+2026-04-14 22:13:22,660 | INFO | aiogram.dispatcher | Polling stopped for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 22:13:25,494 | INFO | aiogram.dispatcher | Start polling
+2026-04-14 22:13:26,469 | INFO | aiogram.dispatcher | Run polling for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 22:13:33,705 | INFO | aiogram.event | Update id=947784864 is handled. Duration 610 ms by bot id=8792077486
+2026-04-14 22:15:07,010 | INFO | aiogram.event | Update id=947784865 is handled. Duration 234 ms by bot id=8792077486
+2026-04-14 22:15:21,929 | INFO | aiogram.event | Update id=947784866 is handled. Duration 203 ms by bot id=8792077486
+2026-04-14 22:15:23,858 | INFO | aiogram.event | Update id=947784867 is handled. Duration 264 ms by bot id=8792077486
+2026-04-14 22:16:28,600 | INFO | aiogram.dispatcher | Polling stopped
+2026-04-14 22:16:28,861 | INFO | aiogram.dispatcher | Polling stopped for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 22:16:31,665 | INFO | aiogram.dispatcher | Start polling
+2026-04-14 22:16:32,418 | INFO | aiogram.dispatcher | Run polling for bot @yappi_doors_seller_bot id=8792077486 - 'настоящий фейс бот'
+2026-04-14 22:16:42,299 | INFO | aiogram.event | Update id=947784868 is handled. Duration 594 ms by bot id=8792077486
+2026-04-14 22:16:44,170 | INFO | aiogram.event | Update id=947784869 is handled. Duration 234 ms by bot id=8792077486
+2026-04-14 22:16:45,516 | INFO | aiogram.event | Update id=947784870 is handled. Duration 250 ms by bot id=8792077486
